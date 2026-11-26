@@ -1,0 +1,37 @@
+:root { --bg:#e8f0f3; --card:#fff; --line:#c3d4da; --ink:#0e2a33; --mut:#4b6872; --acc:#0b7285; --warm:#f59f00; --ok:#2b8a3e; --focus:#e8590c }
+* { box-sizing: border-box; margin: 0 }
+html { font-size: clamp(14px, 2.3vmin, 44px) }
+body { min-height: 100vh; background: var(--bg); color: var(--ink); font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; line-height: 1.35 }
+#app { min-height: 100vh; max-width: 1800px; margin: 0 auto; padding: 3vmin 4vmin; display: flex; flex-direction: column; gap: 2.2vmin }
+h1 { font-size: 2.5rem; letter-spacing: -.01em } h2 { font-size: 1.8rem }
+.mut, .note { color: var(--mut) } .note { font-size: .85rem }
+.bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap }
+.xp { height: .7rem; width: 14rem; margin-top: .3rem; background: var(--line); border-radius: 1rem; overflow: hidden }
+.xp i { display: block; height: 100%; background: var(--acc) }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 1.2rem }
+button { font: inherit; color: var(--ink); background: var(--card); border: .16rem solid var(--line); border-radius: 1rem; padding: 1rem 1.4rem; min-height: 3.4rem; cursor: pointer; text-align: left }
+button:hover { border-color: var(--acc) }
+button:focus-visible, input:focus-visible { outline: .3rem solid var(--focus); outline-offset: .2rem }
+button:disabled { opacity: .4; cursor: not-allowed }
+.card { display: flex; flex-direction: column; gap: .4rem; padding: 1.6rem } .card b { font-size: 1.6rem } .ico { font-size: 3.2rem }
+.primary { background: var(--acc); border-color: var(--acc); color: #fff; font-weight: 700; text-align: center; font-size: 1.5rem; min-width: 12rem }
+.lv, .row { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center } .row { justify-content: center }
+.lv button { min-width: 8rem; text-align: center; font-size: 1.6rem }
+.game { flex: 1; display: flex; flex-direction: column; gap: 1.4rem; align-items: center; justify-content: center; text-align: center }
+.hud { font-size: 1.5rem; color: var(--mut) }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; width: min(70vmin, 100%) }
+.pad { aspect-ratio: 1; border-radius: 1.6rem; transition: background .12s, transform .12s }
+.pad.on { background: var(--warm); border-color: var(--ink); transform: scale(1.05) }
+.big { font-size: min(16vmin, 9rem); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums }
+.ring { --p: 0; width: min(46vmin, 26rem); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--acc) calc(var(--p) * 1%), var(--line) 0) }
+.ring > div { width: 84%; aspect-ratio: 1; border-radius: 50%; background: var(--bg); display: grid; place-content: center }
+.track { position: relative; width: min(100%, 70rem); height: 1.4rem; margin-top: 2.6rem; background: var(--line); border-radius: 1rem }
+.track i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--ok); border-radius: 1rem; transition: width .2s }
+.track span { position: absolute; left: 0; top: -2.6rem; font-size: 2.2rem; transform: translateX(-50%); transition: left .2s }
+table { width: 100%; border-collapse: collapse } th, td { padding: .7rem; text-align: left; border-bottom: .1rem solid var(--line) }
+input { font: inherit; color: var(--ink); background: var(--card); border: .16rem solid var(--line); border-radius: .8rem; padding: .6rem 1rem; width: 12rem }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important } }
+.cam { position: fixed; right: 2vmin; bottom: 2vmin; width: max(26vmin, 16rem); padding: .4rem; z-index: 5; background: var(--card); border: .16rem solid var(--line); border-radius: 1rem }
+.mir { position: relative; transform: scaleX(-1) }
+.mir video, .mir canvas { display: block; width: 100%; border-radius: .7rem } .mir canvas { position: absolute; inset: 0 }
+.cam small { display: block; margin-top: .3rem; text-align: center; color: var(--ink); font-size: .9rem }
