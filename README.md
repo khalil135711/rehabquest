@@ -1,6 +1,8 @@
 # RehabQuest
 
 Rehab games for laptop, smart TV and smart board. TypeScript + Vite, with optional camera tracking (MediaPipe pose).
+<img width="1260" height="832" alt="Bild rehab 1" src="https://github.com/user-attachments/assets/04a3f4e5-2601-4d38-b2db-87e52eefe1e5" />
+<img width="1260" height="832" alt="reahb 2" src="https://github.com/user-attachments/assets/41aea161-770f-4d1f-818c-b7fef55a9bcf" />
 
 ## Start
 
